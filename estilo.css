@@ -1,0 +1,102 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+#contenedor{
+    border: 1px solid grey;
+    width: 90%;
+    margin: 25px auto;
+    padding: 10px;
+}
+
+#cabecera{
+    height: 150px;
+    padding: 10px;
+    border: 1px solid blue;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+#titulo{
+    width: 30%;     /*TOMAN PEDAZO DE LA CABECERA*/
+   /* border: 1px solid;*/
+
+}
+
+#menu{
+    width: 70%;
+    /*border: 1px solid red*/
+}
+
+#menu ul{               /*selector por herencia*/
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+
+#menu ul li{
+    padding: 5px;
+
+}
+
+#menu ul li a{
+   text-decoration: none;
+   padding: 10px 5px;
+   text-transform: uppercase;/*para cambiar en mayuscula*/
+   color: purple;
+}
+
+#menu ul li a:hover{/*ESTE EFECTO HOVER ES PARA DAR ESTILO EN TIEMPO REAL*/
+   background-color: black;/* SI SELECCIONAMOS  SE VUELVE NEGRO */
+   color: white;/* LA LETRA SE VUELVE BLANCO CUANDO SELECCIONAMOS*/
+   border-radius: 5px;
+   
+}
+
+#contenido{
+    border: 1px solid red;
+    margin: 10px;
+    height: 400px;
+    overflow-y: scroll;/* ocultar y la barra de desplazamiento*/
+    scroll-behavior: smooth;
+
+}
+
+#contenido img{
+    height: 150px;
+    margin: 10px;
+
+}
+
+#peliculas {
+   padding: 10px;
+   margin: 10px;
+   /*background-color: bisque; */
+}
+
+.films{
+   /* border: 1px solid green;*/
+    margin: 30px;
+    padding-left: 20px;
+}
+
+.films h3{
+    color: blue;
+    text-decoration: underline;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.films ol li{
+    margin: 10px 0 10px;
+
+}
